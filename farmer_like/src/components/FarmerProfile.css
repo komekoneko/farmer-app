@@ -202,7 +202,6 @@
   width: calc(100% - 32px);
   margin: 0 16px 12px 16px;
   padding: 12px 16px;
-  border: none;
   border-radius: 12px;
   background-color: #ffffff;
   border: 1px solid #c8ddcb;
@@ -219,7 +218,7 @@
 
 .home-veg-select:focus {
   border-color: #4a7c59;
-}g
+}
 
 .home-vegetables {
   display: flex;
@@ -265,7 +264,7 @@
 
 
 .stamp-card {
-  background-color: #fff6f4;
+  background-color: #eef6e9;
   margin: 0 16px 24px 16px;
   padding: 16px;
   border-radius: 18px;
@@ -305,8 +304,8 @@
 }
 
 .stamp-filled .stamp-icon {
-  border: 2px solid #e05a47;
-  background-color: #ffeae6;
+  border: 2px solid #6ea84f;
+  background-color: #e6f2dd;
 }
 
 .stamp-farm {
@@ -318,7 +317,7 @@
 .stamp-complete {
   margin: 16px 0 0 0;
   padding: 12px;
-  background-color: #e05a47;
+  background-color: #6ea84f;
   color: #ffffff;
   font-weight: bold;
   text-align: center;
