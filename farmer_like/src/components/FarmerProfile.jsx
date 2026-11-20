@@ -19,6 +19,7 @@ const vegetableEmojis = {
   キャベツ: "🥬",
   ほうれん草: "🥬",
   かぼちゃ: "🎃",
+  春菊: "🥬"
 };
 
 const vegetableRecipes = {
@@ -31,6 +32,7 @@ const vegetableRecipes = {
   レタス: ["レタスチャーハン", "シーザーサラダ"],
   キャベツ: ["回鍋肉", "キャベツの浅漬け"],
   かぼちゃ: ["かぼちゃの煮物", "かぼちゃサラダ"],
+    春菊: ["春菊のおひたし", "春菊のごま和え"]
 };
 
 const comboRecipes = {
@@ -51,7 +53,7 @@ function FarmerProfile() {
   const [homeVegs, setHomeVegs] = useState([]);
   const [stampedFarmers, setStampedFarmers] = useState([]);
 
-  const rallyVeg = "トマト";
+  const rallyVeg = "きゅうり";
   const rallyFarmers = farmers.filter((f) => f.vegetables.includes(rallyVeg));
 
   useEffect(() => {
@@ -118,7 +120,7 @@ function FarmerProfile() {
       <div className="comment">{farmer.comment}</div>
 
       <div className="stamp-card">
-        <h2 className="stamp-title">🍅 トマトラリー</h2>
+        <h2 className="stamp-title">🥒 きゅうりラリー</h2>
         <div className="stamps">
           {rallyFarmers.map((f) => (
             <div
@@ -128,7 +130,7 @@ function FarmerProfile() {
               key={f.id}
             >
               <span className="stamp-icon">
-                {stampedFarmers.includes(f.id) ? "🍅" : "?"}
+                {stampedFarmers.includes(f.id) ? "🥒" : "?"}
               </span>
               <span className="stamp-farm">{f.farmName}</span>
             </div>
@@ -136,7 +138,7 @@ function FarmerProfile() {
         </div>
         {stampedFarmers.length === rallyFarmers.length && (
           <p className="stamp-complete">
-            コンプリート！好きなトマトを一つ無料でプレゼント🎉
+            コンプリート！好きなきゅうりを一つ無料でプレゼント🎉
           </p>
         )}
       </div>
