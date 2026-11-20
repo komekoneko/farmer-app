@@ -1,30 +1,30 @@
 [
   {
-    "id": "Tanaka",
-    "name": "田中正彦",
-    "farmName": "田中農園",
-    "location": "東京都八王子市",
+    "id": "Shimizu",
+    "name": "清水進",
+    "farmName": "清水農園",
+    "location": "神奈川県茅ヶ崎市",
     "headerImage": "/images/header.jpg",
     "profileImage": "/images/profile.jpg",
-    "comment": "有機栽培にこだわり、農薬を使わない安全な野菜づくりをしています。家族みんなに安心して食べてもらえる野菜を届けたいです。",
+    "comment": "トマトときゅうりを主に、年中さまざまな野菜を販売しています",
     "salesLocations": [
       {
-        "name": "イオンスーパー八王子店",
-        "days": "出品日: 毎週水曜、土曜、日曜",
-        "mapUrl": "https://maps.google.com"
-      },
-      {
-        "name": "八王子市場",
-        "days": "出品日: 毎週土曜",
-        "mapUrl": "https://maps.google.com"
-      },
-      {
-        "name": "マルエツ多摩店",
+        "name": "マルエツ BLiX茅ヶ崎店",
         "days": "出品日: 毎日",
-        "mapUrl": "https://maps.google.com"
+        "mapUrl": "https://www.google.com/maps?rlz=1C5MACD_en___JP1115&udm&fvr=1&pvq=Cg0vZy8xMXhuNDlsYzE2Ii8KKeODnuODq-OCqOODhCDjg5bjg6rjg4Pjgq_jgrkg6IyF44O25bSO5bqXEAIYA4kBNjBnycmyvxo&lqi=Cinjg57jg6vjgqjjg4Qg44OW44Oq44OD44Kv44K5IOiMheODtuW0juW6lyIDiAEBSKbY5MTQvICACFo6EAAQARACEAMYABgCGAMiKuODnuODq-OCqOODhCDjg5bjg6rjg4Pjgq_jgrkg6IyF44O25bSOIOW6l5IBDWdyb2Nlcnlfc3RvcmWaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnRPVDFWdE5UTlVNakZZVTFoWk5HUkhWblJOUmtwb1ZHeFdXRmx1WXhBQvoBBAgAEB8&vet=10CAAQoqAOahcKEwiAgubHtpWYAxUAAAAAHQAAAAAQDA..i&cs=0&um=1&ie=UTF-8&fb=1&gl=jp&sa=X&ftid=0x6018530074f2ce69:0x1abfb2c9c9673036"
+      },
+      {
+        "name": "茅ヶ崎海辺の朝市",
+        "days": "出品日: 毎週土曜",
+        "mapUrl": "https://www.google.com/maps/place/%E8%8C%85%E3%83%B6%E5%B4%8E%E5%85%AC%E5%9C%92+%E7%AC%AC1%E9%A7%90%E8%BB%8A%E5%A0%B4(%E9%AB%98%E7%A0%82%E9%80%9A%E3%82%8A%E5%81%B4)/@35.319777,139.4060161,17z/data=!3m1!4b1!4m6!3m5!1s0x60184d0051e80fcd:0xba7ed70599420fc!8m2!3d35.319777!4d139.4060161!16s%2Fg%2F11w9tvsxvk?entry=ttu&g_ep=EgoyMDI2MTExNy4wIKXMDSoASAFQAw%3D%3D"
+      },
+      {
+        "name": "マックスバリュエクスプレス茅ヶ崎浜須賀店",
+        "days": "出品日: 毎週金曜、土曜",
+        "mapUrl": "https://www.google.com/maps?rlz=1C5MACD_en___JP1115&udm&fvr=1&pvq=Cg0vZy8xMWZ5emZrbDAwIhsKFeODnuODg-OCr-OCueODkOODquODpRACGAOJAWQiKqhnvqSn&lqi=Ch7jg57jg4Pjgq_jgrnjg5Djg6rjg6XojIXjg7bltI4iA4gBAUiAkOPm962AgAhaJxAAGAAYASIf44Oe44OD44Kv44K544OQ44Oq44OlIOiMheODtuW0jpIBDWdyb2Nlcnlfc3RvcmWaASNDaFpEU1VoTk1HOW5TMFZKUTBGblNVTmtlbHB5VlVSbkVBRfoBBAgAECY&vet=10CAAQoqAOahcKEwiwovq4t5WYAxUAAAAAHQAAAAAQCg..i&cs=0&um=1&ie=UTF-8&fb=1&gl=jp&sa=X&ftid=0x60184d8b05d42661:0xa7a4be67a82a2264"
       }
     ],
-    "vegetables": ["トマト", "きゅうり", "なす"]
+    "vegetables": [ "きゅうり", "春菊"]
   },
   {
     "id": "corne",
