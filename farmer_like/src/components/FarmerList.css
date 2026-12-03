@@ -75,32 +75,43 @@
   color: #888888;
 }
 
-/* iPad・PCではカードを2列に並べる */
+/* iPad・PCでは3列の縦型カードギャラリーにする */
 @media (min-width: 768px) {
   body {
     background-color: #eef1ea;
   }
   .farmer-list {
-    max-width: 760px;
+    max-width: 940px;
     min-height: auto;
     margin: 32px auto;
-    padding: 24px;
+    padding: 28px 24px 32px;
     border-radius: 24px;
     box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 16px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
   }
   .app-title {
-    grid-column: 1 / -1; /* タイトルは横いっぱい */
+    grid-column: 1 / -1;
     padding: 8px 0 4px;
   }
   .search-bar {
-    grid-column: 1 / -1; /* 検索バーも横いっぱい */
+    grid-column: 1 / -1;
     width: 100%;
     margin: 0 0 8px 0;
   }
   .farmer-card {
-    margin: 0; /* 余白はgridのgapで付けるのでリセット */
+    flex-direction: column; /* 写真を上、名前を下にして縦型カードに */
+    text-align: center;
+    gap: 14px;
+    padding: 28px 16px;
+    margin: 0;
+  }
+  .card-image {
+    width: 120px; /* 写真を大きくして主役に */
+    height: 120px;
+  }
+  .card-info {
+    align-items: center;
   }
 }
