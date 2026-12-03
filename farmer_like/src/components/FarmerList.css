@@ -74,3 +74,33 @@
   margin: 0;
   color: #888888;
 }
+
+/* iPad・PCではカードを2列に並べる */
+@media (min-width: 768px) {
+  body {
+    background-color: #eef1ea;
+  }
+  .farmer-list {
+    max-width: 760px;
+    min-height: auto;
+    margin: 32px auto;
+    padding: 24px;
+    border-radius: 24px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  .app-title {
+    grid-column: 1 / -1; /* タイトルは横いっぱい */
+    padding: 8px 0 4px;
+  }
+  .search-bar {
+    grid-column: 1 / -1; /* 検索バーも横いっぱい */
+    width: 100%;
+    margin: 0 0 8px 0;
+  }
+  .farmer-card {
+    margin: 0; /* 余白はgridのgapで付けるのでリセット */
+  }
+}
